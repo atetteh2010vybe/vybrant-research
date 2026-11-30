@@ -53,3 +53,15 @@
 - semaglutide: replaced four unlinked "Emerging research" summaries with sourced entries:
   Carmina 2023 (PCOS, PMID 37762862), Verma 2022 STEP 1–3 CRP (PMID 36467859),
   Choi 2025 mouse muscle mitochondria (PMID 40254778), Hendershot 2025 alcohol use disorder RCT (PMID 39937469).
+
+## 2026-11-30
+- tirzepatide · Marino et al. · Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis · PMID 43106401
+- tirzepatide · Lu et al. · Weight Reduction Heterogenicity and Mediators of GLP-1RAs and Dual Agonists for Individuals With Obesity: A Meta-Analysis · PMID 42733128
+- semaglutide · SUSTAIN OPTIMIZE (Rodbard et al.) · Efficacy and Safety of Once-Weekly Semaglutide 2.0 mg as an Add-On to Dose-Reduced Insulin Glargine versus Dose-Titrated Insulin Glargine in People With Type 2 Diabetes and Overweight (SUSTAIN OPTIMIZE) · PMID 42504064
+- semaglutide · ESSENCE quality-of-life analysis (Augusto et al.) · EQ-5D health utility gains with once-weekly semaglutide 2.4 mg in people with MASH and F2/F3 fibrosis: An analysis of ESSENCE · PMID 42580587
+- mots-c · Ren et al. · Nrf2 Inhibits CXCL2-Dependent Neutrophil Recruitment to Alleviate Airway Inflammation and Epithelial Barrier Injury in House Dust Mite-Induced Murine Asthma · PMID 43091814
+- semax · Moore et al. · Synthetic analogue of adrenocorticotropic hormone, ACTH(4-7)PGP shows broad efficacy in mucopolysaccharidosis III spectrum · PMID 43074484
+- nad · Micarelli et al. · Intra-Procedural and 24-Hour Safety of Physician-Supervised Outpatient Intravenous Micronutrient and Coenzyme Therapy: A Real-World Retrospective Study of 1433 Infusion Procedures in 155 Adults · PMID 43091660
+- nad · Abe et al. · Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study · PMID 43030118
+- nad-sublingual · Zhang et al. · Nicotinamide mononucleotide supplementation improves polycystic ovary syndrome by activating silent regulatory protein 2 mediated lactate dehydrogenase A lysine 119 deacetylation to enhance glycolytic activity · PMID 42892420
+- glutathione-injection · Bai et al. · Hyaluronic acid-based skin booster with glutathione combined with 1064-nm Nd:YAG laser and oral tranexamic acid for melasma: A prospective comparative study · PMID 42888572

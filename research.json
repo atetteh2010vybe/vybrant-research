@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "pages": {
   "tirzepatide": {
    "name": "Compounded Tirzepatide",
@@ -321,6 +321,42 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42837024/",
      "pmid": "42837024",
      "added": "2026-11-23",
+     "auto": true
+    },
+    {
+     "id": "marino-et-al-atrial-fibrillation-in-patients-treated",
+     "cats": [
+      "heart"
+     ],
+     "study": "Marino et al.",
+     "meta": "2026 · Am J Cardiovasc Drugs",
+     "title": "Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis",
+     "studied": "21 randomized trials (30,252 adults with type 2 diabetes or obesity) comparing tirzepatide with placebo or other diabetes medicines.",
+     "finding": "Tirzepatide was not linked to a clear change in reported atrial fibrillation (an irregular heartbeat) compared with placebo or other medicines.",
+     "limit": "Most of the data came from one trial against dulaglutide, heart rhythm was not checked on a schedule, and a meaningful rise in risk could not be ruled out.",
+     "design": "Systematic review",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43106401/",
+     "pmid": "43106401",
+     "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "lu-et-al-weight-reduction-heterogenicity-and-medi",
+     "cats": [
+      "weight"
+     ],
+     "study": "Lu et al.",
+     "meta": "2026 · Clin Obes",
+     "title": "Weight Reduction Heterogenicity and Mediators of GLP-1RAs and Dual Agonists for Individuals With Obesity: A Meta-Analysis",
+     "studied": "32 trials (40,408 adults with obesity) testing GLP-1 medicines and dual-agonist medicines such as tirzepatide.",
+     "finding": "Weight loss varied widely; tirzepatide and longer treatment (72 weeks or more) were linked to more weight loss, while type 2 diabetes, sleep apnea and fatty liver disease were linked to less.",
+     "limit": "Results differed greatly between trials, and this type of analysis shows links, not causes.",
+     "design": "Meta-analysis",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42733128/",
+     "pmid": "42733128",
+     "added": "2026-11-30",
      "auto": true
     }
    ]
@@ -702,6 +738,43 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42777687/",
      "pmid": "42777687",
      "added": "2026-11-23",
+     "auto": true
+    },
+    {
+     "id": "rodbard-et-al-efficacy-and-safety-of-once-weekly-semag",
+     "cats": [
+      "diabetes",
+      "weight"
+     ],
+     "study": "SUSTAIN OPTIMIZE (Rodbard et al.)",
+     "meta": "2026 · Diabetes Obes Metab",
+     "title": "Efficacy and Safety of Once-Weekly Semaglutide 2.0 mg as an Add-On to Dose-Reduced Insulin Glargine versus Dose-Titrated Insulin Glargine in People With Type 2 Diabetes and Overweight (SUSTAIN OPTIMIZE)",
+     "studied": "573 adults with type 2 diabetes and overweight who were already using basal insulin, followed for 40 weeks.",
+     "finding": "Semaglutide added to insulin glargine lowered A1c and body weight more than insulin glargine alone, with fewer severe low blood sugar events but more stomach-related side effects.",
+     "limit": "People knew which treatment they received (open-label), and the trial lasted 40 weeks.",
+     "design": "Human randomized trial",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42504064/",
+     "pmid": "42504064",
+     "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "augusto-et-al-eq-5d-health-utility-gains-with-once-wee",
+     "cats": [
+      "liver"
+     ],
+     "study": "ESSENCE quality-of-life analysis (Augusto et al.)",
+     "meta": "2026 · JHEP Rep",
+     "title": "EQ-5D health utility gains with once-weekly semaglutide 2.4 mg in people with MASH and F2/F3 fibrosis: An analysis of ESSENCE",
+     "studied": "800 adults with MASH (fatty liver with inflammation) and moderate to advanced liver scarring (F2-F3) in the ESSENCE trial, followed for 72 weeks.",
+     "finding": "Semaglutide led to a small but statistically significant gain in a quality-of-life score compared with placebo.",
+     "limit": "This was an exploratory analysis, and the quality-of-life scores were estimated from another survey rather than measured directly.",
+     "design": "Human randomized trial",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42580587/",
+     "pmid": "42580587",
+     "added": "2026-11-30",
      "auto": true
     }
    ]
@@ -1196,6 +1269,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42895211/",
      "pmid": "42895211",
      "added": "2026-11-16",
+     "auto": true
+    },
+    {
+     "id": "ren-et-al-nrf2-inhibits-cxcl2-dependent-neutrophil",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Ren et al.",
+     "meta": "2026 · Int J Mol Sci",
+     "title": "Nrf2 Inhibits CXCL2-Dependent Neutrophil Recruitment to Alleviate Airway Inflammation and Epithelial Barrier Injury in House Dust Mite-Induced Murine Asthma",
+     "studied": "Mice with house dust mite-induced asthma, plus a computer analysis of public human asthma gene data.",
+     "finding": "In mice, MOTS-c switched on a protective protein called Nrf2, which lowered an inflammation signal (CXCL2) and reduced neutrophil-driven airway inflammation.",
+     "limit": "Not tested in people; the MOTS-c results came from mouse experiments.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43091814/",
+     "pmid": "43091814",
+     "added": "2026-11-30",
      "auto": true
     }
    ]
@@ -2283,6 +2374,25 @@
      "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
      "added": "2026-11-15",
      "auto": false
+    },
+    {
+     "id": "moore-et-al-synthetic-analogue-of-adrenocorticotropi",
+     "cats": [
+      "mechanism",
+      "cognition"
+     ],
+     "study": "Moore et al.",
+     "meta": "2026 · Mol Ther",
+     "title": "Synthetic analogue of adrenocorticotropic hormone, ACTH(4-7)PGP shows broad efficacy in mucopolysaccharidosis III spectrum",
+     "studied": "Mouse models of Sanfilippo syndrome (MPS IIIA and IIIC, a rare inherited brain disease), plus lab-grown nerve cells from mice and from patients.",
+     "finding": "Semax (ACTH(4-7)PGP) restored nerve-cell signaling, improved memory, slowed brain disease and lengthened life in the mice, with no side effects seen.",
+     "limit": "Not tested in people; results come from mice and lab-grown cells for a rare childhood disease.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43074484/",
+     "pmid": "43074484",
+     "added": "2026-11-30",
+     "auto": true
     }
    ]
   },
@@ -2567,6 +2677,45 @@
      "pmid": "43040090",
      "added": "2026-11-23",
      "auto": true
+    },
+    {
+     "id": "micarelli-et-al-intra-procedural-and-24-hour-safety-of-p",
+     "cats": [
+      "human",
+      "injection",
+      "safety"
+     ],
+     "study": "Micarelli et al.",
+     "meta": "2026 · Medicina (Kaunas)",
+     "title": "Intra-Procedural and 24-Hour Safety of Physician-Supervised Outpatient Intravenous Micronutrient and Coenzyme Therapy: A Real-World Retrospective Study of 1433 Infusion Procedures in 155 Adults",
+     "studied": "155 adults who had 1,433 IV vitamin and coenzyme infusions at one outpatient clinic, including 76 IV NAD+ sessions.",
+     "finding": "All side effects were mild or moderate, but NAD+-only infusions had side effects in about 86% of sessions, far more than other infusion types (about 11%).",
+     "limit": "This looked back at one clinic's records with no comparison group, and side effects after people went home were likely undercounted.",
+     "design": "Retrospective human study",
+     "badge": "gold",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43091660/",
+     "pmid": "43091660",
+     "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "abe-et-al-unlocking-the-healthy-aging-potential-of",
+     "cats": [
+      "human",
+      "aging"
+     ],
+     "study": "Abe et al.",
+     "meta": "2026 · Nutrients",
+     "title": "Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study",
+     "studied": "40 Japanese adults aged 45 to 65 who took NMN alone, NMN combination products or placebo for 6 weeks.",
+     "finding": "No group had statistically significant improvements in heart-lung fitness or thinking tests compared with placebo, and no serious side effects were reported.",
+     "limit": "Small, short, open-label study, and most products mixed NMN with other ingredients, so effects of NMN alone are unclear.",
+     "design": "Small human study",
+     "badge": "gold",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43030118/",
+     "pmid": "43030118",
+     "added": "2026-11-30",
+     "auto": true
     }
    ]
   },
@@ -2848,6 +2997,24 @@
      "pmid": "42848371",
      "added": "2026-11-23",
      "auto": true
+    },
+    {
+     "id": "zhang-et-al-nicotinamide-mononucleotide-supplementat",
+     "cats": [
+      "metabolic"
+     ],
+     "study": "Zhang et al.",
+     "meta": "2026 · Int J Biol Macromol",
+     "title": "Nicotinamide mononucleotide supplementation improves polycystic ovary syndrome by activating silent regulatory protein 2 mediated lactate dehydrogenase A lysine 119 deacetylation to enhance glycolytic activity",
+     "studied": "Rats with a PCOS-like condition (caused by letrozole and a high-fat diet), plus human granulosa-like KGN cells grown in the lab.",
+     "finding": "NMN, an NAD+ building block, raised ovarian NAD+ and improved insulin resistance, high male hormone levels, cycle regularity and ovary appearance in the rats.",
+     "limit": "Not tested in people; results come from rats and lab-grown cells.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42892420/",
+     "pmid": "42892420",
+     "added": "2026-11-30",
+     "auto": true
     }
    ]
   },
@@ -3092,6 +3259,25 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43047195/",
      "pmid": "43047195",
      "added": "2026-11-23",
+     "auto": true
+    },
+    {
+     "id": "bai-et-al-hyaluronic-acid-based-skin-booster-with",
+     "cats": [
+      "human",
+      "skin"
+     ],
+     "study": "Bai et al.",
+     "meta": "2026 · Medicine (Baltimore)",
+     "title": "Hyaluronic acid-based skin booster with glutathione combined with 1064-nm Nd:YAG laser and oral tranexamic acid for melasma: A prospective comparative study",
+     "studied": "50 Chinese women with melasma given laser treatment plus tranexamic acid pills, randomized to add or not add glutathione injected into the skin in a hyaluronic acid carrier; 36 finished.",
+     "finding": "Adding the glutathione skin booster led to greater and longer-lasting melasma improvement than laser and tranexamic acid alone, with only mild, short-lived side effects.",
+     "limit": "Small study with many dropouts, and glutathione was given in a combined product alongside other treatments.",
+     "design": "Human randomized trial",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42888572/",
+     "pmid": "42888572",
+     "added": "2026-11-30",
      "auto": true
     }
    ]
