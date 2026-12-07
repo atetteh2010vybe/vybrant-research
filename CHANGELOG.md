@@ -65,3 +65,13 @@
 - nad · Abe et al. · Unlocking the Healthy Aging Potential of Novel NMN-Based Nutritional Formulations: Cardiopulmonary, Cognitive, and Aging-Related Outcomes in a 42-Day Open-Label Study · PMID 43030118
 - nad-sublingual · Zhang et al. · Nicotinamide mononucleotide supplementation improves polycystic ovary syndrome by activating silent regulatory protein 2 mediated lactate dehydrogenase A lysine 119 deacetylation to enhance glycolytic activity · PMID 42892420
 - glutathione-injection · Bai et al. · Hyaluronic acid-based skin booster with glutathione combined with 1064-nm Nd:YAG laser and oral tranexamic acid for melasma: A prospective comparative study · PMID 42888572
+
+## 2026-12-07
+- tirzepatide · Zhou et al. · Coronary artery disease -related outcomes associated with semaglutide and tirzepatide in type 2 diabetes mellitus and obesity: a systematic review and meta-analysis · PMID 42469143
+- tirzepatide · Zhang et al. · Comparative Effects of Pharmacological Treatment on Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Systematic Review and Network Meta-analysis of Randomized Controlled Trials · PMID 42955666
+- semaglutide · FLOW kidney-stage analysis (Friedman et al.) · Changes in Metabolic and Blood Pressure Outcomes With Semaglutide Across Chronic Kidney Disease Stages: A Post Hoc Analysis of the FLOW Trial · PMID 42977539
+- semaglutide · STEP UP muscle analysis (Hjelmesæth et al.) · Effect of Semaglutide on Thigh Skeletal Muscle Volume, Fat Infiltration and Physical Function in People With Obesity: Secondary Analysis of STEP UP · PMID 42764399
+- mots-c · Liang et al. · Lipocalin 2+ mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation · PMID 43113722
+- bpc-157 · Venkatakrishnan et al. · Rising documented use of unapproved BPC-157 and associated patient-reported outcomes curated from clinical notes · PMID 43122278
+- tb-500 · Zhang et al. · Thymosin β4 Mitigates Acute Cerebral Infarction Via Inhibition of the TLR4/NF-κB Pathway and Suppression of Neuronal Pyroptosis · PMID 42593616
+- tb-500 · Chai et al. · Paracrine TMSB4X signaling from oligodendrocytes promotes diffuse glioma dissemination · PMID 42934271

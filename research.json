@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "pages": {
   "tirzepatide": {
    "name": "Compounded Tirzepatide",
@@ -357,6 +357,42 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42733128/",
      "pmid": "42733128",
      "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "zhou-et-al-coronary-artery-disease-related-outcomes-associat",
+     "cats": [
+      "heart"
+     ],
+     "study": "Zhou et al.",
+     "meta": "2026 · Nutr Metab Cardiovasc Dis",
+     "title": "Coronary artery disease -related outcomes associated with semaglutide and tirzepatide in type 2 diabetes mellitus and obesity: a systematic review and meta-analysis",
+     "studied": "45 randomized trials of adults with type 2 diabetes and/or obesity who took semaglutide or tirzepatide, pooled together.",
+     "finding": "In the tirzepatide trials, most heart artery outcomes were not clearly different from the comparison groups, while the semaglutide trials showed lower rates of several heart artery events.",
+     "limit": "Tirzepatide trials had few heart events and little heart-specific data, so its results were less certain.",
+     "design": "Meta-analysis",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42469143/",
+     "pmid": "42469143",
+     "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "zhang-et-al-comparative-effects-of-pharmacological-treatment",
+     "cats": [
+      "heart"
+     ],
+     "study": "Zhang et al.",
+     "meta": "2026 · Drugs",
+     "title": "Comparative Effects of Pharmacological Treatment on Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Systematic Review and Network Meta-analysis of Randomized Controlled Trials",
+     "studied": "20 randomized trials of people with heart failure with mildly reduced or preserved pumping function, comparing 10 newer drugs including tirzepatide.",
+     "finding": "No drug clearly lowered heart-related death or overall death more than the others; compared with empagliflozin, tirzepatide was linked to more side effects, based on very low-certainty evidence.",
+     "limit": "No trial compared the drugs head to head, so all comparisons were indirect and some results were low certainty.",
+     "design": "Systematic review",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42955666/",
+     "pmid": "42955666",
+     "added": "2026-12-07",
      "auto": true
     }
    ]
@@ -775,6 +811,44 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42580587/",
      "pmid": "42580587",
      "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "flow-kidney-stage-analysis-changes-in-metabolic-and-blood-pr",
+     "cats": [
+      "kidney",
+      "diabetes"
+     ],
+     "study": "FLOW kidney-stage analysis (Friedman et al.)",
+     "meta": "2026 · Diabetes Obes Metab",
+     "title": "Changes in Metabolic and Blood Pressure Outcomes With Semaglutide Across Chronic Kidney Disease Stages: A Post Hoc Analysis of the FLOW Trial",
+     "studied": "3,533 adults with type 2 diabetes and chronic kidney disease in the FLOW trial, grouped by kidney function.",
+     "finding": "Compared with placebo, semaglutide lowered HbA1c and body weight over two years, and these effects did not differ by stage of kidney disease; systolic blood pressure also improved more in groups with weaker kidney function.",
+     "limit": "This was a post hoc look at a trial designed for kidney outcomes, so these subgroup results are exploratory.",
+     "design": "Human randomized trial (post hoc analysis)",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42977539/",
+     "pmid": "42977539",
+     "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "step-up-muscle-analysis-effect-of-semaglutide-on-thigh-skele",
+     "cats": [
+      "body",
+      "weight"
+     ],
+     "study": "STEP UP muscle analysis (Hjelmesæth et al.)",
+     "meta": "2026 · Diabetes Obes Metab",
+     "title": "Effect of Semaglutide on Thigh Skeletal Muscle Volume, Fat Infiltration and Physical Function in People With Obesity: Secondary Analysis of STEP UP",
+     "studied": "55 adults with obesity from the STEP UP trial who had MRI body scans (49 on semaglutide, 6 on placebo) over 72 weeks.",
+     "finding": "Compared with placebo, semaglutide reduced total body fat, belly (visceral) fat and fat inside the thigh muscle; thigh muscle volume trended lower but not clearly, and sit-to-stand performance did not decline.",
+     "limit": "Only a small subset of the trial had scans, with just 6 people on placebo, so the results are uncertain.",
+     "design": "Human randomized trial (secondary analysis)",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42764399/",
+     "pmid": "42764399",
+     "added": "2026-12-07",
      "auto": true
     }
    ]
@@ -1288,6 +1362,24 @@
      "pmid": "43091814",
      "added": "2026-11-30",
      "auto": true
+    },
+    {
+     "id": "liang-et-al-lipocalin-2-mast-cells-in-lymph-nodes-promote-tu",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Liang et al.",
+     "meta": "2026 · Nat Cancer",
+     "title": "Lipocalin 2+ mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation",
+     "studied": "Mice with tumors that spread to lymph nodes, plus tumor cell lines; the study looked at MOTS-c made naturally inside cells.",
+     "finding": "In mice, immune cells in lymph nodes raised tumor cells' own MOTS-c, which helped spreading tumor cells act more stem-like and spread further; blocking MOTS-c reduced this.",
+     "limit": "Not tested in people; this study looked at MOTS-c made inside the body during cancer spread, not MOTS-c given as a treatment.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43113722/",
+     "pmid": "43113722",
+     "added": "2026-12-07",
+     "auto": true
     }
    ]
   },
@@ -1506,6 +1598,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42885452/",
      "pmid": "42885452",
      "added": "2026-11-15",
+     "auto": true
+    },
+    {
+     "id": "venkatakrishnan-et-al-rising-documented-use-of-unapproved-bp",
+     "cats": [
+      "human"
+     ],
+     "study": "Venkatakrishnan et al.",
+     "meta": "2026 · Biol Methods Protoc",
+     "title": "Rising documented use of unapproved BPC-157 and associated patient-reported outcomes curated from clinical notes",
+     "studied": "Medical notes of 1,039 U.S. patients with documented BPC-157 use (2020 to 2026), sorted by an AI tool and checked by physicians.",
+     "finding": "Documented BPC-157 use rose about 22-fold from 2020 to 2025; improvement was mostly patient-reported and was not different from people starting steroids, PRP or NSAIDs.",
+     "limit": "This was a review of medical notes, not a controlled trial, so it could not show whether BPC-157 works or is safe.",
+     "design": "Human observational",
+     "badge": "gold",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43122278/",
+     "pmid": "43122278",
+     "added": "2026-12-07",
      "auto": true
     }
    ]
@@ -1758,6 +1868,42 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42431294/",
      "pmid": "42431294",
      "added": "2026-11-16",
+     "auto": true
+    },
+    {
+     "id": "zhang-et-al-thymosin-4-mitigates-acute-cerebral-infarction-v",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Zhang et al.",
+     "meta": "2026 · Appl Biochem Biotechnol",
+     "title": "Thymosin β4 Mitigates Acute Cerebral Infarction Via Inhibition of the TLR4/NF-κB Pathway and Suppression of Neuronal Pyroptosis",
+     "studied": "Mouse nerve cells in a lab dish and rats with an induced stroke; tested full-length thymosin beta-4 (Tβ4).",
+     "finding": "In rats, thymosin beta-4 reduced stroke size, brain swelling and inflammation and improved nerve function scores, partly by calming the TLR4/NF-κB inflammation pathway.",
+     "limit": "Not tested in people; the study used full-length thymosin beta-4, not the shorter TB-500 fragment.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42593616/",
+     "pmid": "42593616",
+     "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "chai-et-al-paracrine-tmsb4x-signaling-from-oligodendrocytes",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Chai et al.",
+     "meta": "2026 · Oncogene",
+     "title": "Paracrine TMSB4X signaling from oligodendrocytes promotes diffuse glioma dissemination",
+     "studied": "Human brain tumor (glioma) samples, lab cells and mouse models; the study looked at thymosin beta-4 made naturally by nearby brain cells.",
+     "finding": "Thymosin beta-4 released by nearby brain support cells helped glioma tumor cells grow and spread; blocking this signal slowed tumor spread in animals.",
+     "limit": "Not tested as a treatment in people; this looked at thymosin beta-4 made inside the body in brain cancer, not TB-500 given as a product.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42934271/",
+     "pmid": "42934271",
+     "added": "2026-12-07",
      "auto": true
     }
    ]
