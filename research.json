@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "pages": {
   "tirzepatide": {
    "name": "Compounded Tirzepatide",
@@ -393,6 +393,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42955666/",
      "pmid": "42955666",
      "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "summit-sex-analysis-effects-of-tirzepatide-in-obesity-related-hfpef",
+     "cats": [
+      "heart"
+     ],
+     "study": "SUMMIT sex analysis (Borlaug et al.)",
+     "meta": "2026 · JACC Heart Fail",
+     "title": "Effects of Tirzepatide in Obesity-Related HFpEF by Sex: A Prespecified Secondary Analysis From the SUMMIT Trial",
+     "studied": "731 adults with obesity and heart failure with preserved pumping function (393 women, 338 men) in the SUMMIT trial, randomly assigned to tirzepatide or placebo; symptoms were checked at 52 weeks.",
+     "finding": "Tirzepatide lowered the risk of heart-related death or worsening heart failure, and improved symptoms and walking distance, about the same in women and men.",
+     "limit": "This was a planned look at subgroups within one trial, so it was not designed to prove differences between women and men.",
+     "design": "Human randomized trial (secondary analysis)",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42417681/",
+     "pmid": "42417681",
+     "added": "2026-12-14",
      "auto": true
     }
    ]
@@ -849,6 +867,42 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42764399/",
      "pmid": "42764399",
      "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "zhang-et-al-semaglutide-modulates-explore-exploit-decision-making",
+     "cats": [
+      "emerging"
+     ],
+     "study": "Zhang et al.",
+     "meta": "2026 · Psychol Med",
+     "title": "Semaglutide modulates explore/exploit decision-making in major depressive disorder: A randomized clinical trial",
+     "studied": "72 adults with major depression randomly assigned to oral semaglutide (35) or placebo (37) for 16 weeks; they played a computer reward-choice game before and after.",
+     "finding": "People taking semaglutide changed how they made choices in the game, more often picking the option they expected to pay off best while still exploring some uncertain options; weight loss did not explain these changes.",
+     "limit": "This was a secondary analysis of a small trial that measured choices in a computer game, not depression symptoms or daily life.",
+     "design": "Human randomized trial (secondary analysis)",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42904347/",
+     "pmid": "42904347",
+     "added": "2026-12-14",
+     "auto": true
+    },
+    {
+     "id": "ahmadi-et-al-effect-of-subcutaneous-semaglutide-injection-on-blood-pressure",
+     "cats": [
+      "cardio"
+     ],
+     "study": "Ahmadi et al.",
+     "meta": "2026 · Diabetes Res Clin Pract",
+     "title": "The effect of subcutaneous semaglutide injection on blood pressure: a systematic review and meta-analysis of randomized controlled trials",
+     "studied": "7 placebo-controlled randomized trials with about 20,000 adults given semaglutide injections.",
+     "finding": "Compared with placebo, semaglutide lowered the top blood pressure number by about 3.5 points on average, with only a very small drop in the bottom number.",
+     "limit": "Only 7 trials were included, and the small change in the bottom number depended on one large trial.",
+     "design": "Systematic review",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42987980/",
+     "pmid": "42987980",
+     "added": "2026-12-14",
      "auto": true
     }
    ]
@@ -1380,6 +1434,24 @@
      "pmid": "43113722",
      "added": "2026-12-07",
      "auto": true
+    },
+    {
+     "id": "lee-et-al-mitochondrial-derived-peptides-mediate-cell-adhesion",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Lee et al.",
+     "meta": "2026 · Exp Eye Res",
+     "title": "Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells",
+     "studied": "Lab-grown human and mouse cells from the clear front layer of the eye (cornea), treated with MOTS-c or a related peptide, humanin.",
+     "finding": "MOTS-c and humanin made corneal surface cells attach more firmly and move more slowly, which the authors suggest could matter for eye conditions where these cells come loose.",
+     "limit": "Cell study only; not tested in people or animals.",
+     "design": "Cell study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43154325/",
+     "pmid": "43154325",
+     "added": "2026-12-14",
+     "auto": true
     }
    ]
   },
@@ -1904,6 +1976,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42934271/",
      "pmid": "42934271",
      "added": "2026-12-07",
+     "auto": true
+    },
+    {
+     "id": "chen-et-al-comparative-transcriptomic-profiling-of-diabetic-wound",
+     "cats": [
+      "skin"
+     ],
+     "study": "Chen et al.",
+     "meta": "2026 · Genes (Basel)",
+     "title": "Comparative Transcriptomic Profiling of Diabetic Wound Responses to Recombinant Periplaneta americana Thymosin Isoforms in Male ob/ob Mice",
+     "studied": "Male diabetic (ob/ob) mice with skin wounds; thymosin beta-4 was used as a comparison for three thymosin proteins from cockroaches. Number of mice not stated in the abstract.",
+     "finding": "By day 8, wounds treated on the skin with thymosin beta-4 or the cockroach thymosins were 95-97% closed, compared with 81% for wounds treated with a salt-water control.",
+     "limit": "Not tested in people; the study focused on the insect proteins, and thymosin beta-4 was used only as a comparison.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42938412/",
+     "pmid": "42938412",
+     "added": "2026-12-14",
      "auto": true
     }
    ]

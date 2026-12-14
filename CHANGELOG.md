@@ -75,3 +75,10 @@
 - bpc-157 · Venkatakrishnan et al. · Rising documented use of unapproved BPC-157 and associated patient-reported outcomes curated from clinical notes · PMID 43122278
 - tb-500 · Zhang et al. · Thymosin β4 Mitigates Acute Cerebral Infarction Via Inhibition of the TLR4/NF-κB Pathway and Suppression of Neuronal Pyroptosis · PMID 42593616
 - tb-500 · Chai et al. · Paracrine TMSB4X signaling from oligodendrocytes promotes diffuse glioma dissemination · PMID 42934271
+
+## 2026-12-14
+- tirzepatide · SUMMIT sex analysis (Borlaug et al.) · Effects of Tirzepatide in Obesity-Related HFpEF by Sex: A Prespecified Secondary Analysis From the SUMMIT Trial · PMID 42417681
+- semaglutide · Zhang et al. · Semaglutide modulates explore/exploit decision-making in major depressive disorder: A randomized clinical trial · PMID 42904347
+- semaglutide · Ahmadi et al. · The effect of subcutaneous semaglutide injection on blood pressure: a systematic review and meta-analysis of randomized controlled trials · PMID 42987980
+- mots-c · Lee et al. · Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells · PMID 43154325
+- tb-500 · Chen et al. · Comparative Transcriptomic Profiling of Diabetic Wound Responses to Recombinant Periplaneta americana Thymosin Isoforms in Male ob/ob Mice · PMID 42938412
