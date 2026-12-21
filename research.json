@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "pages": {
   "tirzepatide": {
    "name": "Compounded Tirzepatide",
@@ -411,6 +411,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42417681/",
      "pmid": "42417681",
      "added": "2026-12-14",
+     "auto": true
+    },
+    {
+     "id": "baali-et-al-tirzepatide-weight-management-without-diabetes",
+     "cats": [
+      "weight"
+     ],
+     "study": "Baali et al.",
+     "meta": "2026 · Saudi Med J",
+     "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis",
+     "studied": "15 studies (7 randomized trials and 8 look-back studies) with about 38,000 adults with overweight or obesity who did not have diabetes.",
+     "finding": "People on tirzepatide lost about 3.4 kg more than people on semaglutide and about 17.7 kg more than people on placebo; nausea was the most common side effect.",
+     "limit": "Results varied a lot between studies, about 1 in 5 people stopped because of side effects, and more than half of the studies were not randomized.",
+     "design": "Systematic review",
+     "badge": "dark",
+     "pmid": "43195834",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+     "added": "2026-12-21",
      "auto": true
     }
    ]
@@ -1451,6 +1469,25 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43154325/",
      "pmid": "43154325",
      "added": "2026-12-14",
+     "auto": true
+    },
+    {
+     "id": "alizade-et-al-exercise-intensity-hippocampal-mots-c-aging-model",
+     "cats": [
+      "exercise",
+      "aging"
+     ],
+     "study": "Alizade et al.",
+     "meta": "2026 · Aging Brain",
+     "title": "Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model.",
+     "studied": "Male rats (7 per group) given D-galactose to mimic aging, then trained with moderate, interval or sprint exercise for 8 weeks.",
+     "finding": "All three types of exercise raised MOTS-c levels in a memory area of the brain and improved maze memory tests compared with untrained rats.",
+     "limit": "Not tested in people; MOTS-c was measured, not given as a treatment, and the groups were small.",
+     "design": "Animal study",
+     "badge": "tint",
+     "pmid": "43219677",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
+     "added": "2026-12-21",
      "auto": true
     }
    ]
@@ -3250,6 +3287,25 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42892420/",
      "pmid": "42892420",
      "added": "2026-11-30",
+     "auto": true
+    },
+    {
+     "id": "blomquist-et-al-qualia-nad-blood-nad-levels",
+     "cats": [
+      "human",
+      "aging"
+     ],
+     "study": "Blomquist et al.",
+     "meta": "2026 · Integr Med (Encinitas)",
+     "title": "Qualia NAD+® Increases NAD+ Levels in Human Participants: A Double-Blind, Placebo-Controlled Study.",
+     "studied": "25 healthy adults aged 40 to 65 who took an oral multi-ingredient NAD+ supplement (9 people) or a placebo (16 people) daily for 28 days.",
+     "finding": "Blood NAD+ levels rose by about 74% on average in the supplement group compared with about 4% in the placebo group, and no side effects were reported.",
+     "limit": "The study was small, short, not randomized, run by the company that makes the product, and the product contains many ingredients besides NAD+ boosters.",
+     "design": "Small human study",
+     "badge": "gold",
+     "pmid": "43208835",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43208835/",
+     "added": "2026-12-21",
      "auto": true
     }
    ]

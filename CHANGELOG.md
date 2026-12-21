@@ -82,3 +82,8 @@
 - semaglutide · Ahmadi et al. · The effect of subcutaneous semaglutide injection on blood pressure: a systematic review and meta-analysis of randomized controlled trials · PMID 42987980
 - mots-c · Lee et al. · Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells · PMID 43154325
 - tb-500 · Chen et al. · Comparative Transcriptomic Profiling of Diabetic Wound Responses to Recombinant Periplaneta americana Thymosin Isoforms in Male ob/ob Mice · PMID 42938412
+
+## 2026-12-21
+- tirzepatide · Baali et al. · The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis · PMID 43195834
+- mots-c · Alizade et al. · Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model. · PMID 43219677
+- nad-sublingual · Blomquist et al. · Qualia NAD+® Increases NAD+ Levels in Human Participants: A Double-Blind, Placebo-Controlled Study. · PMID 43208835
