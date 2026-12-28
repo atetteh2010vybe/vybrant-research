@@ -87,3 +87,8 @@
 - tirzepatide · Baali et al. · The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis · PMID 43195834
 - mots-c · Alizade et al. · Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model. · PMID 43219677
 - nad-sublingual · Blomquist et al. · Qualia NAD+® Increases NAD+ Levels in Human Participants: A Double-Blind, Placebo-Controlled Study. · PMID 43208835
+
+## 2026-12-28
+- mots-c · Wang et al. · Targeting mitochondria-ER contact integrity with MOTS-c protects against cigarette smoke-driven skeletal muscle dysfunction. · PMID 43228097
+- nad · Gao et al. · Auxiliary hypoglycemic effects of β-nicotinamide mononucleotide in hyperglycemic mice and patients with type 2 diabetes. · PMID 43240593
+- nad-sublingual · Gao et al. · Auxiliary hypoglycemic effects of β-nicotinamide mononucleotide in hyperglycemic mice and patients with type 2 diabetes. · PMID 43240593

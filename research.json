@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "pages": {
   "tirzepatide": {
    "name": "Compounded Tirzepatide",
@@ -1488,6 +1488,24 @@
      "pmid": "43219677",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
      "added": "2026-12-21",
+     "auto": true
+    },
+    {
+     "id": "wang-et-al-mots-c-cigarette-smoke-skeletal-muscle",
+     "cats": [
+      "mechanism"
+     ],
+     "study": "Wang et al.",
+     "meta": "2026 · Metabolism",
+     "title": "Targeting mitochondria-ER contact integrity with MOTS-c protects against cigarette smoke-driven skeletal muscle dysfunction.",
+     "studied": "Mice exposed to cigarette smoke, mouse muscle cells exposed to smoke extract in a lab dish, and blood MOTS-c levels in people with COPD (numbers not stated in the abstract).",
+     "finding": "Giving MOTS-c improved muscle function and reduced muscle shrinking in smoke-exposed mice, and it protected muscle cells and their energy use from smoke damage in the lab.",
+     "limit": "MOTS-c treatment was not tested in people; the human part only linked blood MOTS-c levels with muscle function in COPD.",
+     "design": "Animal study",
+     "badge": "tint",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228097/",
+     "pmid": "43228097",
+     "added": "2026-12-28",
      "auto": true
     }
    ]
@@ -2989,6 +3007,25 @@
      "pmid": "43030118",
      "added": "2026-11-30",
      "auto": true
+    },
+    {
+     "id": "gao-et-al-nmn-type-2-diabetes-blood-sugar",
+     "cats": [
+      "human",
+      "metabolic"
+     ],
+     "study": "Gao et al.",
+     "meta": "2026 · Exp Clin Endocrinol Diabetes",
+     "title": "Auxiliary hypoglycemic effects of β-nicotinamide mononucleotide in hyperglycemic mice and patients with type 2 diabetes.",
+     "studied": "112 adults with type 2 diabetes randomly given oral NMN (an NAD+ building block) or a placebo for 60 days, plus mice with high blood sugar and human skin cells in a lab.",
+     "finding": "The authors reported that people taking NMN had better fasting blood sugar and glucose tolerance after 60 days, and NMN also lowered blood sugar in mice.",
+     "limit": "The abstract did not say how large the blood sugar changes were, and this was a single 60-day study at one research group.",
+     "design": "Human randomized trial",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240593/",
+     "pmid": "43240593",
+     "added": "2026-12-28",
+     "auto": true
     }
    ]
   },
@@ -3306,6 +3343,25 @@
      "pmid": "43208835",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43208835/",
      "added": "2026-12-21",
+     "auto": true
+    },
+    {
+     "id": "gao-et-al-nmn-type-2-diabetes-blood-sugar",
+     "cats": [
+      "human",
+      "metabolic"
+     ],
+     "study": "Gao et al.",
+     "meta": "2026 · Exp Clin Endocrinol Diabetes",
+     "title": "Auxiliary hypoglycemic effects of β-nicotinamide mononucleotide in hyperglycemic mice and patients with type 2 diabetes.",
+     "studied": "112 adults with type 2 diabetes randomly given oral NMN (an NAD+ building block) or a placebo for 60 days, plus mice with high blood sugar and human skin cells in a lab.",
+     "finding": "The authors reported that people taking NMN had better fasting blood sugar and glucose tolerance after 60 days, and NMN also lowered blood sugar in mice.",
+     "limit": "The abstract did not say how large the blood sugar changes were, and this was a single 60-day study at one research group.",
+     "design": "Human randomized trial",
+     "badge": "dark",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240593/",
+     "pmid": "43240593",
+     "added": "2026-12-28",
      "auto": true
     }
    ]
